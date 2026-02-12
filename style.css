@@ -1,0 +1,45 @@
+.display {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    font-size: 30px;
+    text-align: right; /* 右寄せ */
+    margin-bottom: 5px; /* 下の余白 */
+    padding: 10px; /* 内側の余白 */
+    box-sizing: border-box; /* パディングとボーダーを含めて幅を計算 */
+    border: 2px solid #000; /* 黒い枠線 */
+    background-color: #000; /* 黒い背景色 */
+    color: white; /* 白い文字色 */
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4列のグリッドレイアウト */
+    gap: 3px; /* ボタン間の隙間 */
+    max-width: 600px;
+    width: 100%; 
+    height: auto;
+    box-sizing: border-box;
+}
+
+.buttons button {
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px; /* 角を丸くする */
+  padding: 12px; /* ボタン内の余白 */
+  box-sizing: border-box; /* パディングとボーダーを含めて幅を計算 */
+}
+
+
+.ac {
+  grid-column: span 2; /* ACボタンを2列分に拡張 */
+}
+
+.equal {
+  grid-column: span 2; /* =ボタンを2列分に拡張 */
+}
+
+
+.buttons button {
+    width: 100%;
+}
